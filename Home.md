@@ -1,6 +1,7 @@
 # Welcome to the GOAT wiki!
 
+
 ## Current Progress
 
-### 6 Nov 2016
+_6 Nov 2016_
 + Working on server-side rendering concepts for better SEO
