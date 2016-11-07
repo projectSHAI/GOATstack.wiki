@@ -22,3 +22,6 @@ Redux also makes client side testing extremely easy. Instead of using testBeds w
 For more information on Redux and how awesome it is, visit [here](http://redux.js.org/)
 
 If you want to learn more about the angular 2 implimentation of Redux, visit [here](https://github.com/angular-redux/ng2-redux)
+
+## Coming Soon
+We want to eventually integrate a yeoman generator and boilerplates to simplify client-side component, directive, services, actions, reducers, pipes, and server-side endpoints. 
