@@ -6,10 +6,13 @@ Upon looking inside the gulpfile.js you'll notice that no tasks are present? **T
 
 Check out the [gulpclass](https://github.com/pleerock/gulpclass) package to get a better syntactical understanding
 
+Main tasks are [gulp](#gulp), [gulp prod](#gulp_prod), [gulp build:prod](#gulp_build_prod), [gulp test](#gulp_test), [gulp test:e2e](#gulp_test_e2e)
+
 **Note**: _there are a lot more tasks than the ones you should use, you will observe this in each task's flowchart_
 
 # Lets see some tasks already
 
+<a name="gulp"></a>
 ### `gulp`: starts development environment on http://localhost:5000
 1. **env_dev**-> change the process.env.NODE_ENV to development
 2. **lint** -> lint all ts and scss files inside the project
@@ -28,6 +31,7 @@ Check out the [gulpclass](https://github.com/pleerock/gulpclass) package to get 
 6. **nodemon** -> start the node server
 7. **watch** -> watch the ts, html, scss, config files for individual compilation when changed
 
+<a name="gulp_prod"></a>
 ### `gulp prod`: start the production environment on http://localhost:8443
 
 **Note**: _build_client_prod is very workaround because of @angular/compiler-cli issues. We plan on simplifying this when all issues are resolved_
@@ -58,6 +62,7 @@ Check out the [gulpclass](https://github.com/pleerock/gulpclass) package to get 
   6. delete_tmp -> delete tmp folder
 5. **nodemon_prod** -> start the node server (for production)
 
+<a name="gulp_build_prod"></a>
 ### `gulp build:prod`: Build the production ready app without running
 1. **build_clean** -> clean any js files from the dist and app folders
 2. **build_project_prod** -> build project into dist for production
@@ -82,6 +87,7 @@ Check out the [gulpclass](https://github.com/pleerock/gulpclass) package to get 
   5. compress_css -> uglify style.css in dist
   6. delete_tmp -> delete tmp folder
 
+<a name="gulp_test"></a>
 ### `gulp test`: Builds project and runs jasmine and karma for server/client-side testing
 1. **env_test**-> change the process.env.NODE_ENV to test
 2. **lint** -> lint all ts and scss files inside the project
@@ -101,6 +107,7 @@ Check out the [gulpclass](https://github.com/pleerock/gulpclass) package to get 
 7. **test_client** -> runs karma/jasmine testing on client component spec files
 8. **exit** -> use to exit testing process
 
+<a name="gulp_test_e2e"></a>
 ### `gulp test:e2e`
 
 
