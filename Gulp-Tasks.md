@@ -16,7 +16,7 @@ The GOAT-stack uses gulp to organize complex tasks that involves building the ap
   2. build -> compiles ts files into dist
   3. build_sequence
     1. build_sass -> compile style.scss file into dist
-    2. build_html -> use gulp-replace to inject default app information and move to dist
+    2. build_html -> use gulp-replace to inject default app information into index.html and move to dist
     3. build_assets -> compress and move jpg,png,and svg files to dist
     4. build_systemConf -> move development systemjs.config file to dist
 6. **nodemon** -> start the node server
