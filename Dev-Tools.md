@@ -3,6 +3,7 @@
 + Redux accomplishes this for us, it's awesome!
   + one-to-many relationship cycles indead of many-to-many
   + immutable objects prevent random mutations (read only is faster)
+  + introduces invaluable development tools for debugging (redux-logger, redux devTools)
   + Testing becomes easy because of pure functions and functional programming
 
 ## Our Reasoning
