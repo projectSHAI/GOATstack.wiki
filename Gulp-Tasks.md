@@ -82,7 +82,7 @@ Check out the [gulpclass](https://github.com/pleerock/gulpclass) package to get 
   5. compress_css -> uglify style.css in dist
   6. delete_tmp -> delete tmp folder
 
-### `gulp test`
+### `gulp test`: Builds project and runs jasmine and karma for server/client-side testing
 1. **env_test**-> change the process.env.NODE_ENV to test
 2. **lint** -> lint all ts and scss files inside the project
   1. scsslint
