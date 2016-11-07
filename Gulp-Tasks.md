@@ -6,7 +6,12 @@ Upon looking inside the gulpfile.js you'll notice that no tasks are present? **T
 
 Check out the [gulpclass](https://github.com/pleerock/gulpclass) package to get a better syntactical understanding
 
-Main tasks are [gulp](#gulp), [gulp prod](#gulp_prod), [gulp build:prod](#gulp_build_prod), [gulp test](#gulp_test), [gulp test:e2e](#gulp_test_e2e)
+Main tasks are...
++ [gulp](#gulp)
++ [gulp prod](#gulp_prod) 
++ [gulp build:prod](#gulp_build_prod) 
++ [gulp test](#gulp_test) 
++ [gulp test:e2e](#gulp_test_e2e)
 
 **Note**: _there are a lot more tasks than the ones you should use, you will observe this in each task's flowchart_
 
