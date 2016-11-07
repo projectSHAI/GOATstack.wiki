@@ -113,7 +113,22 @@ Main tasks are...
 8. **exit** -> use to exit testing process
 
 <a name="gulp_test_e2e"></a>
-### `gulp test:e2e`
+### `gulp test:e2e`: Builds the project and start protractor e2e tests
+1. **env_test**-> change the process.env.NODE_ENV to test
+2. **lint** -> lint all ts and scss files inside the project
+  1. scsslint
+  2. tslint
+3. **mongod_start** -> start the mongo server as a child process
+4. **build_clean** -> clean any js files from the dist and app folders
+5. **build_project** -> builds the project for development into the dist folder
+  1. replace_main_dev -> use gulp-replace to change the main.ts file for dev configuration
+  2. build -> compiles ts files into dist
+  3. build_sequence
+    1. build_sass -> compile style.scss file into dist
+    2. build_html -> use gulp-replace to inject default app information into index.html and move to dist
+    3. build_assets -> compress and move jpg,png,and svg files to dist
+    4. build_systemConf -> move development systemjs.config file to dist
+6. **protractor** -> updates the selenium webdriver, then starts protractor tests in app-e2e folder
 
 
 
