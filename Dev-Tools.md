@@ -24,4 +24,4 @@ For more information on Redux and how awesome it is, visit [here](http://redux.j
 If you want to learn more about the angular 2 implimentation of Redux, visit [here](https://github.com/angular-redux/ng2-redux)
 
 ## Coming Soon
-We want to eventually integrate a yeoman generator and boilerplates to simplify client-side component, directive, services, actions, reducers, pipes, and server-side endpoints. 
+We want to eventually integrate a yeoman generator and boilerplates to simplify client-side component, directive, services, actions, reducers, pipes creation and server-side endpoint creation. 
