@@ -1,3 +1,10 @@
+## Quick Overview
++ We want a stack that's fast and scale-able
++ Redux accomplishes this for us, it's awesome!
+  + one-to-many relationship cycles indead of many-to-many
+  + immutable objects prevent random mutations (read only is faster)
+  + Testing becomes easy because of pure functions and functional programming
+
 ## Our Reasoning
 We at GOAT wanted to design a stack that would make it easy for developers to implement fast and scale-able web-applications. Most people coming from angular understand the concepts of MVC, but with this architecture there are downfalls. In time when an application becomes overly complicated you end up with many-to-many relationships between components, directives, and services. This can become extremely painful very quickly as changing one thing can propagate throughout the entire application, potentially breaking it (let the debugging begin!!). This is why we have chosen to make Redux the point-man of our stack.
 
