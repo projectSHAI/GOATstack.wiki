@@ -48,6 +48,10 @@ Check out the [gulpclass](https://github.com/pleerock/gulpclass) package to get 
     9. replace_main_dev -> bring main.ts back to dev config
     10. replace_aot_pre -> bring tsconfig-aot.json back to first compile config
   2. build_sequence_prod
+    1. build_sass -> compile style.scss file into dist
+    2. build_html -> use gulp-replace to inject default app information into prod index.html and move to dist
+    3. build_assets -> compress and move jpg,png,and svg files to dist
+    4. build_index -> move the production systemjs.config files to dist (index.js & systemjs.server)
   3. build_server_prod -> build then server then bundle
   4. compress_server -> compress the server bundle
   5. compress_css -> compress all css
