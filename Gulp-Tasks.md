@@ -1,12 +1,52 @@
 The GOAT-stack uses gulp to organize complex tasks that involves building the application for different environments. Upon looking inside the gulpfile.js you'll notice that no tasks are present? We decided that if we were obligated to use typescript on the client side, then we might as well develop with it in every aspect of the stack. Unfortunately gulp does not search for a gulpfile.ts and precompile but rather a gulpfile.js and execute. **The real gulpfile (where all the tasks are) is located in the `config/gulp/gulpclass.ts` file**. We decided that using typescript would be benifitial for developers because of the es6 capabilities that are part of the superset (most notable: _string interpolation_).
 
-**Note**: _there are a lot more tasks than discussed below, you will observe this each task's flowchart_
+**Note**: _there are a lot more tasks than the ones you shoulduse, you will observe this in each task's flowchart_
 
-## Lets see some tasks already
+# Lets see some tasks already
 
-#### `gulp`
+### `gulp`: starts development environment on http://localhost:5000
+1. **env_dev**-> change the process.env.NODE_ENV to development
+2. **lint** -> lint all ts and scss files inside the project
+  1. scsslint
+  2. tslint
+3. **mongod_start** -> start the mongo server as a child process
+4. **build_clean** -> clean any js files from the dist and app folders
+5. **build_project** -> builds the project for development into the dist folder
+  1. replace_main_dev -> use gulp-replace to change the main.ts file for dev configuration
+  2. build -> compiles ts files into dist
+  3. build_sequence
+    1. build_sass -> compile style.scss file into dist
+    2. build_html -> use gulp-replace to inject default app information and move to dist
+    3. build_assets -> compress and move jpg,png,and svg files to dist
+    4. build_systemConf -> move development systemjs.config file to dist
+6. **nodemon** -> start the node server
+7. **watch** -> watch the ts, html, scss, config files for individual compilation when changed
 
-#### `gulp prod`
+### `gulp prod`: start the production environment on http://localhost:8443
+
+**Note**: _build_client_prod is very workaround because of @angular/compiler-cli issues_
+
+1. **env_prod**-> change the process.env.NODE_ENV to production
+2. **mongod_start** -> start the mongo server as a child process
+3. **build_clean** -> clean any js files from the dist and app folders
+4. **build_project_prod** -> build project into dist for production
+  1. build_client_prod -> build the client then bundle (rollup) and compress
+    1. replace_main_dev -> make sure main.ts starts in dev config
+    2. replace_aot_pre -> make sure tsconfig-aot.json starts in first compile config
+    3. compile_client_prod -> first compilation! js files into ngc-aot/tsc folder and ngfactory into app folder
+    4. replace_main_prod -> change main.ts to production config
+    5. replace_aot_fin -> change tsconfig-aot.json to final compilation config 
+    6. compile_client_prod -> second compilation! js and ngfactory files into ngc-aot folder (not ngc-aot/tsc)
+    7. rollup_client -> use rollup to tree shake and bundle the AoT client compilation
+    8. build_clean_prod -> remove all js, ngfactory, shim files from app and delete ngc-aot folder
+    9. replace_main_dev -> bring main.ts back to dev config
+    10. replace_aot_pre -> bring tsconfig-aot.json back to first compile config
+  2. build_sequence_prod
+  3. build_server_prod -> build then server then bundle
+  4. compress_server -> compress the server bundle
+  5. compress_css -> compress all css
+  6. delete_tmp -> delete tmp folder
+5. **nodemon_prod** -> start the node server (for production)
 
 #### `gulp build:prod`
 
