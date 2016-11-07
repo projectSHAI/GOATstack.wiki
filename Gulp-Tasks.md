@@ -83,6 +83,23 @@ Check out the [gulpclass](https://github.com/pleerock/gulpclass) package to get 
   6. delete_tmp -> delete tmp folder
 
 ### `gulp test`
+1. **env_test**-> change the process.env.NODE_ENV to test
+2. **lint** -> lint all ts and scss files inside the project
+  1. scsslint
+  2. tslint
+3. **mongod_start** -> start the mongo server as a child process
+4. **build_clean** -> clean any js files from the dist and app folders
+5. **build_project** -> builds the project for development into the dist folder
+  1. replace_main_dev -> use gulp-replace to change the main.ts file for dev configuration
+  2. build -> compiles ts files into dist
+  3. build_sequence
+    1. build_sass -> compile style.scss file into dist
+    2. build_html -> use gulp-replace to inject default app information into index.html and move to dist
+    3. build_assets -> compress and move jpg,png,and svg files to dist
+    4. build_systemConf -> move development systemjs.config file to dist
+6. **test_server** -> runs jasmine testing on server spec and integration files
+7. **test_client** -> runs karma/jasmine testing on client component spec files
+8. **exit** -> use to exit testing process
 
 ### `gulp test:e2e`
 
