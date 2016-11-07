@@ -58,7 +58,7 @@ Check out the [gulpclass](https://github.com/pleerock/gulpclass) package to get 
   6. delete_tmp -> delete tmp folder
 5. **nodemon_prod** -> start the node server (for production)
 
-### `gulp build:prod`: Use to build the production application without running
+### `gulp build:prod`: Build the production ready app without running
 1. **build_clean** -> clean any js files from the dist and app folders
 2. **build_project_prod** -> build project into dist for production
   1. build_client_prod -> build the client then bundle (rollup) and compress
