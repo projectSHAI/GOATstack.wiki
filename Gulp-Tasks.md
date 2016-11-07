@@ -1,6 +1,6 @@
 The GOAT-stack uses gulp to organize complex tasks that involves building the application for different environments. Upon looking inside the gulpfile.js you'll notice that no tasks are present? We decided that if we were obligated to use typescript on the client side, then we might as well develop with it in every aspect of the stack. Unfortunately gulp does not search for a gulpfile.ts and precompile but rather a gulpfile.js and execute. **The real gulpfile (where all the tasks are) is located in the `config/gulp/gulpclass.ts` file**. We decided that using typescript would be benifitial for developers because of the es6 capabilities that are part of the superset (most notable: _string interpolation_).
 
-**Note**: _there are a lot more tasks than the ones you shoulduse, you will observe this in each task's flowchart_
+**Note**: _there are a lot more tasks than the ones you should use, you will observe this in each task's flowchart_
 
 # Lets see some tasks already
 
@@ -24,7 +24,7 @@ The GOAT-stack uses gulp to organize complex tasks that involves building the ap
 
 ### `gulp prod`: start the production environment on http://localhost:8443
 
-**Note**: _build_client_prod is very workaround because of @angular/compiler-cli issues_
+**Note**: _build_client_prod is very workaround because of @angular/compiler-cli issues. We plan on simplifying this when all issues are resolved_
 
 1. **env_prod**-> change the process.env.NODE_ENV to production
 2. **mongod_start** -> start the mongo server as a child process
