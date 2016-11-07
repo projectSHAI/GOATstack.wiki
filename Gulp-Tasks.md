@@ -52,9 +52,9 @@ Check out the [gulpclass](https://github.com/pleerock/gulpclass) package to get 
     2. build_html -> use gulp-replace to inject default app information into prod index.html and move to dist
     3. build_assets -> compress and move jpg,png,and svg files to dist
     4. build_index -> move the production systemjs.config files to dist (index.js & systemjs.server)
-  3. build_server_prod -> build then server then bundle
-  4. compress_server -> compress the server bundle
-  5. compress_css -> compress all css
+  3. build_server_prod -> compile/bundle the server into the tmp folder for compression
+  4. compress_server -> compress the server bundle and move to dist
+  5. compress_css -> uglify style.css in dist
   6. delete_tmp -> delete tmp folder
 5. **nodemon_prod** -> start the node server (for production)
 
