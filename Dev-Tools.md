@@ -10,4 +10,5 @@ Also there are many developing advantages as well. Redux gives developers the ab
 Redux also makes client side testing extremely easy. Instead of using testBeds which essentially would create an instance of the entire app.module, Redux embraces the concepts of pure functions and functional programming. And because components are now dumb this means that the actions and reducers do not depend on anything but themselves. So testing an action/reducer would only need an instance of that action/reducer, nothing more. 
 
 For more information on Redux and how awesome it is, visit [here](http://redux.js.org/)
+
 If you want to learn more about the angular 2 implimentation of Redux, visit [here](https://github.com/angular-redux/ng2-redux)
