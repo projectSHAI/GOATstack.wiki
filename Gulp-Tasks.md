@@ -15,7 +15,7 @@ Main tasks:
 
 **Note**: _there are a lot more tasks than the ones you should use, you will observe this in each task's flowchart_
 
-# Lets see some tasks already
+# Let's see some tasks already
 
 <a name="gulp"></a>
 ### `gulp`: starts development environment on http://localhost:5000
