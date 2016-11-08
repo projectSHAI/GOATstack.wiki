@@ -1,8 +1,8 @@
 #Why Gulp?
-It would have been nice to simply use npm run commands to build the stack but things are just too complicated for that. To organize the complexities better GOAT-stack uses gulp to build the application for different environments.
+It would have been nice to simply use npm run commands to build the stack but things are just too complicated for that. To organize the complexities better, GOAT-stack uses gulp to build the application for different environments.
 
 #Our implementation with typescript
-Upon looking inside the gulpfile.js you'll notice that no tasks are present? **The real gulpfile is located in the `config/gulp/gulpclass.ts` file**. We decided that using typescript would be beneficial for developers because of the es6 capabilities that are part of the super-set (most notable: _string interpolation_).
+Upon looking inside the gulpfile.js you'll notice that no tasks are present. **The real gulpfile is located in the `config/gulp/gulpclass.ts` file**. We decided that using typescript would be beneficial for developers because of the es6 capabilities that are part of the super-set (most notable: _string interpolation_).
 
 Check out the [gulpclass](https://github.com/pleerock/gulpclass) package to get a better syntactical understanding
 
