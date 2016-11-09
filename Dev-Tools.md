@@ -7,7 +7,7 @@
   + Testing is simplified due to the nature of pure functions and functional programming
 
 ## Our Reasoning
-We at GOAT wanted to design a stack that would make it easy for developers to implement fast and scale-able web-applications. Most developers coming from angular understand the concepts of MVC, but with this architecture there are downfalls. In time when an application becomes overly complicated you end up with many-to-many relationships between components, directives, and services; which eventually become nested. This phenomena becomes very problematic very quickly, and goes against the core concept which Angular2 proposes which is modular design. This is why we have chosen to make Redux the point-man of our stack, to preserve the modular ideology presented by the Angular team no matter how large or small the application is.
+We at GOAT wanted to design a stack that would make it easy for developers to implement fast and scale-able web-applications. Most developers coming from angular understand the concepts of MVC, but with this architecture there are downfalls. In time when an application becomes overly complicated you end up with many-to-many relationships between components, directives, and services; which eventually become nested. This phenomena becomes very problematic very quickly, and unfortunately this modular design becomes it's own enemy. This is why we have chosen to make Redux the point-man of our stack, to preserve the modular ideology presented by the Angular team no matter how large or small the application is.
 
 # The Redux Epiphany
 
