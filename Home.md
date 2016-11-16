@@ -3,6 +3,12 @@
 
 ## Current Progress
 
+_15 Nov 2016_
++ (currently) working on client side testing examples
+
+_12 Nov 2016_
++ Created an example attribute directive for Angular2
+
 _7 Nov 2016_
 + (currently) working on stack documentation
 
