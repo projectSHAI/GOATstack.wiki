@@ -1,4 +1,4 @@
-#Quick Overview
+#Quick Overview of Client Side Testing
 
 #Our Implementation of Client Side Testing
 
