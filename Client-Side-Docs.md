@@ -8,12 +8,12 @@
 
 ##Key Concepts which are embraced:
 
-MVC:
-Immutability:
-Many-to-one relationships:
-Dependency Injection:
-Live-reload:
-Two way data binding:
+*MVC:
+*Immutability:
+*Many-to-one relationships:
+*Dependency Injection:
+*Live-reload:
+*Two way data binding:
 
 ##Files you will be making:
 
