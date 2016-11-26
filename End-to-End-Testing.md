@@ -4,6 +4,8 @@
 
 ##Technologies used
 
+ * [Protractor](http://www.protractortest.org/#/)
+
 ##Why we chose them
 
 
