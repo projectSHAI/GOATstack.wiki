@@ -24,7 +24,7 @@
 
 ## router.ts
 
-```
+```javascript
 /**
  * GET     /api/wonder            ->  index
  * POST    /api/wonder            ->  create
@@ -50,7 +50,7 @@ export {router as wonderRoutes};
 
 ## spec.ts
 
-```
+```javascript
 import proxyquire = require('proxyquire');
 let pq = proxyquire.noPreserveCache();
 import sinon = require('sinon');
@@ -146,7 +146,7 @@ describe('Wonder API Router:', function() {
 
 ## controller.ts
 
-```
+```javascript
 import * as _ from 'lodash';
 import Wonder from './wonder.model';
 
@@ -275,7 +275,7 @@ export function destroy(req, res) {
 
 ## integration.ts
 
-```
+```javascript
 import app from '../../server';
 import request = require('supertest');
 
