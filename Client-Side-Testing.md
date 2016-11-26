@@ -40,7 +40,7 @@ import { IAppState } from '../../store/index';
 /* UserForm Actions: used to call dispatches to change the userForm
                      object in the store
   
-    LOGIN_FORM_IN       ->   Opens the login form (closes reg form)
+    LOGIN_FORM_IN       ->   Opens the login form
     LOGIN_FORM_OUT      ->   Closes the Login form
 */
 /////////////////////////////////////////////////////////////////////////
