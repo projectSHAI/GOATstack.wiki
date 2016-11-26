@@ -12,7 +12,7 @@
 
 * Karma: We chose Karma because it was made by Google and chosen by Google as a test-runner for Angular 2.
 
-# Because of our implimentation of Redux for Angular2 only two files are responsible for client-side data handling, 'actions' and 'reducers'. Components should only be responsible for DOM event manipulation and/or hooks for the Redux store data to their respective templates. Which means Protractors e2e testing should be responsible for the rest.
+## Because of our implimentation of Redux for Angular2 only two files are responsible for client-side data handling, 'actions' and 'reducers'. Components should only be responsible for DOM event manipulation and/or hooks for the Redux store data to their respective templates. Which means Protractors e2e testing should be responsible for the rest.
 
 * Actions:
   * Primary assumptions to test for:
