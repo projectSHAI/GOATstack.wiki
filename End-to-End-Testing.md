@@ -16,7 +16,7 @@
 
 ## app.e2e-spec.ts
 
-```
+```javascript
 describe('App E2E Tests', function () {
 
   var EC = protractor.ExpectedConditions;
@@ -54,7 +54,7 @@ describe('App E2E Tests', function () {
 
 ## signinout.e2e-spec.ts
 
-```
+```javascript
 describe('Signinout E2E Tests', function () {
 
   var EC = protractor.ExpectedConditions;
