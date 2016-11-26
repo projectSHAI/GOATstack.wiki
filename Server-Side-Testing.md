@@ -12,6 +12,14 @@
 
 ### Server-side testing consists of a spec and integration tests for the router and controller of the endpoint
 
+* Router:
+  * Primary assumptions to test for:
+    * is the router being called.
+    * was the function that was called the correct one.
+* Controller:
+  * Primary assumptions to test for:
+    * does the controller function output match expectations
+
 # Examples
 
 ## router.ts
