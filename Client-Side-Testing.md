@@ -5,6 +5,7 @@
 ## Technologies used
 * [Jasmine](https://jasmine.github.io/)
 * [Karma](https://karma-runner.github.io/1.0/index.html)
+
 ## Why we chose them
 
 * Jasmine: We chose Jasmine as our testing framework due to its simple syntax, and the fact that it is 100% standalone. 
