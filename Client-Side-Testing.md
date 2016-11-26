@@ -111,11 +111,15 @@ describe('UserForm Actions Creator', () => {
 
 reducer.ts
 
+ * click [here](https://github.com/projectSHAI/GOAT-stack/blob/master/app/store/userForm/userForm.transformers.ts) to see the transformers file
+ * click [here](https://github.com/projectSHAI/GOAT-stack/blob/master/app/store/userForm/userForm.types.ts) to see the types file
+ * click [here](https://github.com/projectSHAI/GOAT-stack/blob/master/app/store/userForm/userForm.initial-state.ts) to see the initial-state file
+
 ```
-import { UserFormActions } from ['../../actions/userForm/userForm.actions']();
-import { reimmutifyUserForm } from ['./userForm.transformers']();
-import { IUserForm } from ['./userForm.types']();
-import { INITIAL_STATE } from ['./userForm.initial-state']();
+import { UserFormActions } from '../../actions/userForm/userForm.actions';
+import { reimmutifyUserForm } from './userForm.transformers';
+import { IUserForm } from './userForm.types';
+import { INITIAL_STATE } from './userForm.initial-state';
 
 // Define the reducer that will initiate state changes for userForm
 export function userFormReducer(state: IUserForm = INITIAL_STATE, action: any) {
