@@ -27,5 +27,84 @@
 
 # Examples
 
-## Action
+## actions.ts
 
+```
+import { Injectable } from '@angular/core';
+import { FormGroup, NgForm } from '@angular/forms';
+
+import { NgRedux } from 'ng2-redux';
+import { IAppState } from '../../store/index';
+
+/////////////////////////////////////////////////////////////////////////
+/* UserForm Actions: used to call dispatches to change the userForm
+                     object in the store
+  
+    LOGIN_FORM_IN       ->   Opens the login form (closes reg form)
+    LOGIN_FORM_OUT      ->   Closes the Login form
+*/
+/////////////////////////////////////////////////////////////////////////
+@Injectable()
+export class UserFormActions {
+
+  constructor(private ngRedux: NgRedux<IAppState>) { }
+
+  static LOGIN_FORM_IN: string = 'LOGIN_FORM_IN';
+  static LOGIN_FORM_OUT: string = 'LOGIN_FORM_OUT';
+
+  loginForm(action: boolean) {
+    if (action)
+      this.ngRedux.dispatch({ type: UserFormActions.LOGIN_FORM_IN });
+    else
+      this.ngRedux.dispatch({ type: UserFormActions.LOGIN_FORM_OUT });
+  }
+}
+```
+
+## actions.spec.ts
+
+```
+import { NgRedux } from 'ng2-redux';
+import { UserFormActions } from './userForm.actions';
+
+class MockRedux extends NgRedux<any> {
+  constructor() {
+    super(null);
+  }
+  dispatch: () => {};
+}
+
+describe('UserForm Actions Creator', () => {
+  let actions: UserFormActions;
+  let mockRedux: NgRedux<any>;
+
+  beforeEach(() => {
+    mockRedux = new MockRedux();
+    actions = new UserFormActions(mockRedux);
+  });
+
+  it('should dispatch LOGIN_FORM_IN action', () => {
+    const expectedAction = {
+      type: UserFormActions.LOGIN_FORM_IN
+    };
+
+    spyOn(mockRedux, 'dispatch');
+    actions.loginForm(true);
+
+    expect(mockRedux.dispatch).toHaveBeenCalled();
+    expect(mockRedux.dispatch).toHaveBeenCalledWith(expectedAction);
+  });
+
+  it('should dispatch LOGIN_FORM_OUT action', () => {
+    const expectedAction = {
+      type: UserFormActions.LOGIN_FORM_OUT
+    };
+
+    spyOn(mockRedux, 'dispatch');
+    actions.loginForm(false);
+
+    expect(mockRedux.dispatch).toHaveBeenCalled();
+    expect(mockRedux.dispatch).toHaveBeenCalledWith(expectedAction);
+  });
+});
+```
