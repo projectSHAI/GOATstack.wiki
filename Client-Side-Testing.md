@@ -30,7 +30,7 @@
 
 ## actions.ts
 
-```
+```javascript
 import { Injectable } from '@angular/core';
 import { FormGroup, NgForm } from '@angular/forms';
 
@@ -64,7 +64,7 @@ export class UserFormActions {
 
 ## actions.spec.ts
 
-```
+```javascript
 import { NgRedux } from 'ng2-redux';
 import { UserFormActions } from './userForm.actions';
 
@@ -116,7 +116,7 @@ describe('UserForm Actions Creator', () => {
  * click [here](https://github.com/projectSHAI/GOAT-stack/blob/master/app/store/userForm/userForm.types.ts) to see the types file
  * click [here](https://github.com/projectSHAI/GOAT-stack/blob/master/app/store/userForm/userForm.initial-state.ts) to see the initial-state file
 
-```
+```javascript
 import { UserFormActions } from '../../actions/userForm/userForm.actions';
 import { reimmutifyUserForm } from './userForm.transformers';
 import { IUserForm } from './userForm.types';
@@ -142,7 +142,7 @@ export function userFormReducer(state: IUserForm = INITIAL_STATE, action: any) {
 
 ## reducer.spec.ts
 
-```
+```javascript
 import { Map } from 'immutable';
 import { userFormReducer } from './userForm.reducer';
 import { INITIAL_STATE } from './userForm.initial-state';
