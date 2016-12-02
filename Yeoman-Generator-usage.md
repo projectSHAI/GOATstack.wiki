@@ -5,14 +5,16 @@ The [Yeoman Generator]() is a command line interface which we utilize to create 
 
 ##Installing Stack Yeoman
 
-`$ npm install -g yo GOAT-stack`
+```sh
+$ npm install -g yo GOAT-stack
+```
 
 #Using Yeoman to build the stack
 
-`
+```sh
 $ mkdir [appName] && cd appName
 $ yo goat-stack [name?]
-`
+```
 
 ##Available Yeoman commands
 
