@@ -12,6 +12,8 @@ The [Yeoman Generator]() is a command line interface which we utilize to create 
 * Component
 
   * `yo goat-stack component [name?]`
+    * creates component & component.spec in new component folder (named after name)
+    * connects the component to the app.module; adds import and declaration lines
 
 * Directive
 
