@@ -16,25 +16,30 @@ The [Yeoman Generator]() is a command line interface which we utilize to create 
 
 * Directive
   * `yo goat-stack directive [name?]`
-    * creates new directive template in the directive folder
-    * **NOTE: You must connect the directive to the scope you want to use**
+    * creates new directive template in the directives folder
+    * **NOTE: You must connect the directive to the scope you want it to belong to**
 
 * Pipe
-
   * `yo goat-stack pipe [name?]`
+    * creates new pipe template in the pipes folder
+    * **NOTE: You must connect the pipe to the scope you want it to belong to**
 
 * Service
-
   * `yo goat-stack service [name?]`
+    * creates new service template in the services folder
+    * **NOTE: You must connect the service to the scope you want it to belong to**
 
 * Actions
-
   * `yo goat-stack action [name?]`
+    * creates new actions template in the actions folder
+    * **NOTE: You must connect the actions to the scope you want it to belong to**
 
 * Store Item
-
   * `yo goat-stack action [name?]`
+    * creates new initial-state, reducer, reducer.spec, transformers, and types templates in a new attribute folder in the store folder
+    * connects the store-item to the IAppState; adds the import, store attribute, and reducer to store index.js
 
 * Endpoint
-
   * `yo goat-stack endpoint [name?]`
+    * creates new controller, integration, model, routes, and spec templates in a new endpoint folder in the server api folder
+    * connects the endpoint to the router.js file
