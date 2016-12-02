@@ -33,6 +33,15 @@ Location: `root/app/components/`
 │   │   ├── component-name.component.ts
 ```
 
+* ####component-name
+ * This is the folder which houses all the component files
+* ####component-name.component.html
+ * This is the component template, it uses [template syntax](https://angular.io/docs/ts/latest/guide/template-syntax.html) to scaffold out the html of the component
+* ####component-name.component.scss
+ * This is the components stylesheet. We decided to use SCSS for the capability to use [angular material 2](https://github.com/angular/material2) 
+* ####component-name.component.ts
+ * This is the component file which hosts all of the components functionality. It is what the stylesheet and html template listed above hook to.
+
 ##Directives:
 
 Location: `root/app/directives/`
