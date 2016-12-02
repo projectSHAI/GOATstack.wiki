@@ -10,14 +10,14 @@ The [Yeoman Generator]() is a command line interface which we utilize to create 
 ##Available Yeoman commands
 
 * Component
-
   * `yo goat-stack component [name?]`
     * creates component & component.spec in new component folder (named after name)
     * connects the component to the app.module; adds import and declaration lines
 
 * Directive
-
   * `yo goat-stack directive [name?]`
+    * creates new directive template in the directive folder
+    * **NOTE: You must connect the directive to the scope you want to use**
 
 * Pipe
 
