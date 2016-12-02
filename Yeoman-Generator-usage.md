@@ -3,9 +3,16 @@ The [Yeoman Generator]() is a command line interface which we utilize to create 
 
 #Getting started
 
-##Installing Yeoman
+##Installing Stack Yeoman
 
-##Using Yeoman to build the stack
+`$ npm install -g yo GOAT-stack`
+
+#Using Yeoman to build the stack
+
+`
+$ mkdir [appName] && cd appName
+$ yo goat-stack [name?]
+`
 
 ##Available Yeoman commands
 
