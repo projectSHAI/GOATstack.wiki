@@ -16,7 +16,7 @@ $ mkdir [appName] && cd [appName]
 $ yo goat-stack [name?]
 ```
 
-_**NOTE**: generator will ask for the appName, description, keywords to initialize the stack template with_
+_**NOTE**: generator will prompt for the appName, description, keywords to initialize the stack template_
 
 ##Available Yeoman commands
 
