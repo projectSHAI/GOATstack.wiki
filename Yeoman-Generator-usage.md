@@ -12,7 +12,7 @@ $ npm install -g yo GOAT-stack
 #Using Yeoman to build the stack
 
 ```sh
-$ mkdir [appName] && cd appName
+$ mkdir [appName] && cd [appName]
 $ yo goat-stack [name?]
 ```
 
