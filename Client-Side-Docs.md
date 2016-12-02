@@ -21,14 +21,30 @@
 
 ##Components:
 
+Location: `root/app/components/`
+
 ##Directives:
 
+Location: `root/app/directives/`
+
 ##Services:
+
+Location: `root/app/services/`
+
+##Pipes:
+
+Location: `root/app/pipes/`
+
+##Assets:
+
+Location: `root/app/assets/`
 
 #Redux
 
 ##Actions:
 
-##Reducers:
+Location: `root/app/actions/`
 
 ##The Store:
+
+Location: `root/app/store/`
