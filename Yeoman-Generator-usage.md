@@ -10,16 +10,29 @@ The [Yeoman Generator]() is a command line interface which we utilize to create 
 ##Available Yeoman commands
 
 * Component
+
 `yo goat-stack component name`
+
 * Directive
+
 `yo goat-stack directive name`
+
 * Pipe
+
 `yo goat-stack pipe name`
+
 * Service
+
 `yo goat-stack service name`
+
 * Action
+
 `yo goat-stack action name`
+
 * Store item
+
 `yo goat-stack action name`
+
 * Endpoint
+
 `yo goat-stack endpoint name`
