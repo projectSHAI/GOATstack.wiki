@@ -1,4 +1,4 @@
-# Welcome to the GOAT wiki!
+# Welcome to GOAT-stack!
 
 ## What's new?
 
