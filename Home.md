@@ -1,17 +1,5 @@
 # Welcome to GOAT-stack!
 
-## What's new?
-
- Version 1.0.0 is finally here! 
- 
- Things to look forward too in version 1.1.0:
-* Demo site
- * Portrait styling
- * Sky islands
- * Ocean life
-* Actual stack features
- * Production compiling
-
 <a name="allTech"></a>
 # Technologies used to build the GOAT stack
 <a name="tech"></a>
