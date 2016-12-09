@@ -50,15 +50,13 @@ Main tasks:
 4. **build_project_prod** -> build project into dist for production
   1. build_client_prod -> build the client then bundle (rollup) and compress
     1. replace_main_dev -> make sure main.ts starts in dev config
-    2. replace_aot_pre -> make sure tsconfig-aot.json starts in first compile config
     3. compile_client_prod -> first compilation! js files into ngc-aot/tsc folder and ngfactory into app folder
     4. replace_main_prod -> change main.ts to production config
-    5. replace_aot_fin -> change tsconfig-aot.json to final compilation config 
+    5. move_link_shim -> moves the css.shim files created by first compile to app folder 
     6. compile_client_prod -> second compilation! js and ngfactory files into ngc-aot folder (not ngc-aot/tsc)
     7. rollup_client -> use rollup to tree shake and bundle the AoT client compilation
     8. build_clean_prod -> remove all js, ngfactory, shim files from app and delete ngc-aot folder
     9. replace_main_dev -> bring main.ts back to dev config
-    10. replace_aot_pre -> bring tsconfig-aot.json back to first compile config
   2. build_sequence_prod
     1. build_sass -> compile style.scss file into dist
     2. build_html -> use gulp-replace to inject default app information into prod index.html and move to dist
@@ -76,15 +74,13 @@ Main tasks:
 2. **build_project_prod** -> build project into dist for production
   1. build_client_prod -> build the client then bundle (rollup) and compress
     1. replace_main_dev -> make sure main.ts starts in dev config
-    2. replace_aot_pre -> make sure tsconfig-aot.json starts in first compile config
     3. compile_client_prod -> first compilation! js files into ngc-aot/tsc folder and ngfactory into app folder
     4. replace_main_prod -> change main.ts to production config
-    5. replace_aot_fin -> change tsconfig-aot.json to final compilation config 
+    5. move_link_shim -> moves the css.shim files created by first compile to app folder 
     6. compile_client_prod -> second compilation! js and ngfactory files into ngc-aot folder (not ngc-aot/tsc)
     7. rollup_client -> use rollup to tree shake and bundle the AoT client compilation
     8. build_clean_prod -> remove all js, ngfactory, shim files from app and delete ngc-aot folder
     9. replace_main_dev -> bring main.ts back to dev config
-    10. replace_aot_pre -> bring tsconfig-aot.json back to first compile config
   2. build_sequence_prod
     1. build_sass -> compile style.scss file into dist
     2. build_html -> use gulp-replace to inject default app information into prod index.html and move to dist
