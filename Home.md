@@ -1,7 +1,7 @@
-# Welcome to GOAT-stack!
+# Welcome to GOATstack!
 
 <a name="allTech"></a>
-# Technologies used to build the GOAT stack
+# Technologies used to build the GOATstack
 <a name="tech"></a>
 ## Main Technologies
 
