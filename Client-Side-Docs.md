@@ -112,7 +112,7 @@ Location: `root/client/modules/modulename/components/`
 ```
 .
 ├── components
-│   ├── component-name
+│   ├── name
 │   │   ├── name.component.html
 │   │   ├── name.component.scss
 │   │   ├── name.component.ts
@@ -194,7 +194,7 @@ Location: `root/client/redux/actions/`
 ```
 .
 ├── actions
-│   ├── action-name
+│   ├── name
 │   │   ├── name.actions.spec.ts
 │   │   ├── name.actions.ts
 ```
@@ -207,7 +207,7 @@ Location: `root/client/redux/store/`
 ```
 .
 ├── store
-│   ├── store-item-name
+│   ├── name
 │   │   ├── name.initial-state.ts
 │   │   ├── name.reducer.spec.ts
 │   │   ├── name.reducer.ts
