@@ -125,7 +125,7 @@ This is the component file which hosts all of the components functionality.
 
 ##Directives:
 
-Location: `root/client/components/component-name/directives`
+Location: `root/client/modules/moudle-name/directives`
 
 ####File Structure
 ```
@@ -135,20 +135,25 @@ Location: `root/client/components/component-name/directives`
 ```
 ####directive-name.directive.ts
 We organize directives by component. Each directive serves one a specific purpose. You can read more about directives here: [Attribute Directives](https://angular.io/docs/ts/latest/guide/attribute-directives.html) and here: [Structural Directives ](https://angular.io/docs/ts/latest/guide/structural-directives.html)
+>If a directive is used by multiple modules you may consider placing it in the core module `root/client/modules/core/directives/`
 
 ##Services:
 
-Location: `root/app/services/`
+Location: `root/client/modules/module-name/services/`
+
 ####File Structure
 ```
 .
 ├── services
 │   ├── service-name.service.ts
 ```
+####service-name.service.ts
+The purpose of a service is to transfer data from one place to another, be it two components, from the backend, or from an http request. This file's main purpose is to take data from point A and deliver it to point B. Usually services are [Singletons](https://en.wikipedia.org/wiki/Singleton_pattern) You can learn more about them [here](https://angular.io/docs/ts/latest/tutorial/toh-pt4.html)
+>If you have a service which is used in multiple components you can consider moving it to the core module `root/client/modules/core/services/`
 
 ##Pipes:
 
-Location: `root/app/pipes/`
+Location: `root/client/modules/module-name/pipes/`
 
 ####File Structure
 ```
@@ -156,23 +161,35 @@ Location: `root/app/pipes/`
 ├── pipes
 │   ├── pipe-name.pipe.ts
 ```
+####pipe-name.pipe.ts
+The pipe is very useful, it intercepts the value inside data interpolation in an Angular html template, runs it through some user defined functions and then returns a new value for the interpolation to display to the client. You can learn more about pipes [here](https://angular.io/docs/ts/latest/guide/pipes.html)
+>If you have a pipe which is used in multiple modules you can consider moving it into the core module `root/client/modules/core/pipes/`
 
-##Assets:
+##Public:
 
-Location: `root/app/assets/`
+Location: `root/public/`
 
 ####File Structure
 ```
 .
-├── assets
-│   ├── asset-name.extension
+├── root
+│   ├── public
+│   ├── resource1
+│   │   ├── ...
+│   ├── resource2
+│   │   ├── ...
+│   ├── resource3
+│   │   ├── ...
 ```
+The structure inside of `root/public/` is fair game as long as you properly link to the resources you would like to consume, please organize this however you wish. 
+>Everything inside the `/root/public/` folder is exposed to the client by express in `root/server/express.ts` line 79. As long as you don't change the name of this file anything in the public folder will be accessible in both the client and the server.
+**Do not put anything sensitive in the public folder. anyone and everyone has access to it and can exploit sensitive information placed in it**
 
 #Redux
 
 ##Actions:
 
-Location: `root/app/actions/`
+Location: `root/client/redux/actions/`
 
 ####File Structure
 ```
@@ -185,7 +202,7 @@ Location: `root/app/actions/`
 
 ##The Store:
 
-Location: `root/app/store/`
+Location: `root/client/redux/store/`
 
 ####File Structure
 ```
