@@ -22,7 +22,7 @@
 
 #Angular2
 
-##[main.ts](https://angular.io/docs/ts/latest/guide/appmodule.html#!#main)
+##[app.ts](https://angular.io/docs/ts/latest/guide/appmodule.html#!#main)
 
 Location: `root/client/`
 
@@ -31,7 +31,7 @@ Location: `root/client/`
 .
 ├── client
 │
-│   ├── main.ts
+│   ├── app.ts
 ```
 ####main.ts
 This is the file which gives your Angular application directions on how to bootstrap the project. 
