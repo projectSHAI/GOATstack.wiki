@@ -22,7 +22,7 @@
 
 #Angular2
 
-##[app.ts](https://angular.io/docs/ts/latest/guide/appmodule.html#!#main)
+## Bootstrap file, [app.ts](https://angular.io/docs/ts/latest/guide/appmodule.html#!#main)
 
 Location: `root/client/`
 
