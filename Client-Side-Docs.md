@@ -82,7 +82,7 @@ Location: `root/client/`
 │   ├── app.component.ts
 ```
 ####app.component.ts
-This component is the entry-point of the Angular application it's the first DOM content which will be processed. This component is included in the root module `root/client/app.module.ts` which is then bootstrapped in `main.ts` 
+This component is the entry-point of the Angular application it's the first DOM content which will be processed. This component is included in the root module `root/client/app.module.ts` which is then bootstrapped in `app.ts` 
 ####name.component.html
 This is the component template, it uses [template syntax](https://angular.io/docs/ts/latest/guide/template-syntax.html) to scaffold out the html of the component
 ####name.component.scss
