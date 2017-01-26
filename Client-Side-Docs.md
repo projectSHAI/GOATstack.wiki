@@ -1,10 +1,10 @@
 ##Welcome to the Client side!
 
 ###Technologies you will use:
-* [Angular2]()     - Google's front-end Framework
-* [Redux]()        - A scale-ability framework inspired by Flux which handles all our data flow in the frontend.
-* [Immutable JS]() - A data modeling library which preps our data for optimal compatibility with Redux principles.
-* [Socket IO]()    - A real-time engine which serves to the user without the need for a browser to refresh.
+* [Angular2](https://angular.io/)     - Google's front-end Framework
+* [Redux](http://redux.js.org/)        - A scale-ability framework inspired by Flux which handles all our data flow in the frontend.
+* [Immutable JS](https://facebook.github.io/immutable-js/) - A data modeling library which preps our data for optimal compatibility with Redux principles.
+* [Socket IO](http://socket.io/)    - A real-time engine which serves to the user without the need for a browser to refresh.
 
 ##Key Concepts which are embraced:
 
