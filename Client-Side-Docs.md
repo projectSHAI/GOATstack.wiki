@@ -1,6 +1,6 @@
 ##Welcome to the Client side!
 
-###Technologies you will use:
+###Technologies that GOAT uses:
 * [Angular2](https://angular.io/)     - Google's front-end Framework
 * [Redux](http://redux.js.org/)        - A scale-ability framework inspired by Flux which handles all our data flow in the frontend.
 * [Immutable JS](https://facebook.github.io/immutable-js/) - A data modeling library which preps our data for optimal compatibility with Redux principles.
