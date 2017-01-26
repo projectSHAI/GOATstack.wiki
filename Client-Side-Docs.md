@@ -84,12 +84,12 @@ Location: `root/client/`
 ```
 ####app.component.ts
 This component is the entry-point of the Angular application it's the first DOM content which will be processed. This component is included in the root module `root/client/app.module.ts` which is then bootstrapped in `main.ts` 
+####component-name.component.html
+This is the component template, it uses [template syntax](https://angular.io/docs/ts/latest/guide/template-syntax.html) to scaffold out the html of the component
+####component-name.component.scss
+This is the components stylesheet. We decided to use SCSS for the capability to use [angular material 2](https://github.com/angular/material2) 
 
 ##Module Component
-
-Location: 
-
-##Components:
 
 Location: `root/client/modules/modulename/`
 
@@ -102,6 +102,10 @@ Location: `root/client/modules/modulename/`
 │   ├── component-name.component.scss
 │   ├── component-name.component.ts
 ```
+####component-name.component.ts
+Every module will have at-least one component. That is this component. any subsequent components will be contained in the `./components` folder as defined below.
+
+##Components:
 
 Location: `root/client/modules/modulename/components/`
 
@@ -115,18 +119,13 @@ Location: `root/client/modules/modulename/components/`
 │   │   ├── component-name.component.ts
 ```
 
-####component-name
-his is the folder which houses all the component files
-####component-name.component.html
-This is the component template, it uses [template syntax](https://angular.io/docs/ts/latest/guide/template-syntax.html) to scaffold out the html of the component
-####component-name.component.scss
-This is the components stylesheet. We decided to use SCSS for the capability to use [angular material 2](https://github.com/angular/material2) 
 ####component-name.component.ts
-This is the component file which hosts all of the components functionality. It is what the stylesheet and html template listed above hook to.
+This is the component file which hosts all of the components functionality.
+>any component which is considered global may be put in the core module. `root/client/modules/core/components/`
 
 ##Directives:
 
-Location: `root/app/directives/`
+Location: `root/client/components/component-name/directives`
 
 ####File Structure
 ```
@@ -134,6 +133,8 @@ Location: `root/app/directives/`
 ├── directives
 │   ├── directive-name.directive.ts
 ```
+####directive-name.directive.ts
+We organize directives by component. Each directive serves one a specific purpose. You can read more about directives here: [Attribute Directives](https://angular.io/docs/ts/latest/guide/attribute-directives.html) and here: [Structural Directives ](https://angular.io/docs/ts/latest/guide/structural-directives.html)
 
 ##Services:
 
