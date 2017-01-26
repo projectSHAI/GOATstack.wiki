@@ -6,10 +6,13 @@
 * [Immutable JS](https://facebook.github.io/immutable-js/) - A data modeling library which preps our data for optimal compatibility with Redux principles.
 * [Socket IO](http://socket.io/)    - A real-time engine which serves to the user without the need for a browser to refresh.
 
-##Key Concepts which are embraced:
+##Key Concepts:
+###If you embrace the below points, and gain a deep understanding of each item below you will be able to unlock the GOATstack's full potential.
 
-* MVC:
-* Immutability:
+* Modules & sub-modules
+* Immutability
+* Application States
+* Observables
 * Many-to-one relationships:
 * Dependency Injection:
 * Live-reload:
@@ -19,9 +22,88 @@
 
 #Angular2
 
+##[main.ts](https://angular.io/docs/ts/latest/guide/appmodule.html#!#main)
+
+Location: `root/client/`
+
+####File Structure
+```
+.
+├── client
+│
+│   ├── main.ts
+```
+####main.ts
+This is the file which gives your Angular application directions on how to bootstrap the project. 
+
+##[Root Module](https://angular.io/docs/ts/latest/guide/appmodule.html)
+
+Location: `root/client/`
+
+####File Structure
+```
+.
+├── client
+│
+│   ├── app.module.ts
+```
+####app.module.ts
+Every Angular application will contain at least one module, and that is the [root module](####File Structure ``` . ├── modulename │ │   ├── module-name-routing.module.ts │   ├── module-name.module.ts ```). The main purpose of this module is to setup the application tree, and to give the `root/client/main.ts` file the proper component to bootstrap. In our implementation that component is `root/client/app.component.ts`. 
+
+##Modules
+
+Location: `root/client/modules/`
+
+####File Structure
+```
+.
+├── modulename
+│
+│   ├── module-name-routing.module.ts
+│   ├── module-name.module.ts
+```
+####module-name-routing.module.ts
+This file is a module which is dependent on the `module-name.module.ts` file. It has one very specific purpose, defining all routes which are contained in this specific module. That route once defined will then be used in the core modules routing module located at `root/client/modules/core/core-routing.module.ts`
+
+####module-name.module.ts
+This file is an [NgModule](https://angular.io/docs/ts/latest/guide/ngmodule.html). A Module's purpose is to group segments of an application together based on functionality. 
+>For example all the components services directive etc related to live-chat would be in the live-chat module. 
+
+##Root Component
+
+Location: `root/client/`
+
+####File Structure
+```
+.
+├── client
+│
+│   ├── app.component.html
+│   ├── app.component.scss
+│   ├── app.component.ts
+```
+####app.component.ts
+This component is the entry-point of the Angular application it's the first DOM content which will be processed. This component is included in the root module `root/client/app.module.ts` which is then bootstrapped in `main.ts` 
+
+##Module Component
+
+Location: 
+
 ##Components:
 
-Location: `root/app/components/`
+Location: `root/client/modules/modulename/`
+
+####File Structure
+```
+.
+├── modulename
+│
+│   ├── component-name.component.html
+│   ├── component-name.component.scss
+│   ├── component-name.component.ts
+```
+
+Location: `root/client/modules/modulename/components/`
 
 ####File Structure
 ```
@@ -33,14 +115,14 @@ Location: `root/app/components/`
 │   │   ├── component-name.component.ts
 ```
 
-* ####component-name
- * This is the folder which houses all the component files
-* ####component-name.component.html
- * This is the component template, it uses [template syntax](https://angular.io/docs/ts/latest/guide/template-syntax.html) to scaffold out the html of the component
-* ####component-name.component.scss
- * This is the components stylesheet. We decided to use SCSS for the capability to use [angular material 2](https://github.com/angular/material2) 
-* ####component-name.component.ts
- * This is the component file which hosts all of the components functionality. It is what the stylesheet and html template listed above hook to.
+####component-name
+his is the folder which houses all the component files
+####component-name.component.html
+This is the component template, it uses [template syntax](https://angular.io/docs/ts/latest/guide/template-syntax.html) to scaffold out the html of the component
+####component-name.component.scss
+This is the components stylesheet. We decided to use SCSS for the capability to use [angular material 2](https://github.com/angular/material2) 
+####component-name.component.ts
+This is the component file which hosts all of the components functionality. It is what the stylesheet and html template listed above hook to.
 
 ##Directives:
 
