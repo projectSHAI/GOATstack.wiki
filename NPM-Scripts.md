@@ -6,21 +6,21 @@ Scripts will be found in the scripts.js file located in the _config_ folder.
 ___
 
 Main scripts:
-+ npm start
++ yarn start
    + webpack builds => tree-shakes => bundles application
    + starts webpack-dev-server on http://localhost:8080
-+ npm run prod
++ yarn prod
    + webpack builds => tree-shakes => bundles => compresses application
    + starts node server on http://localhost:8443
-+ npm test
++ yarn test
    + compiles server side and starts jasmine tests on spec and integration api files
    + karma/webpack compiles client and starts client side tests 
-+ npm run e2e
++ yarn e2e
    + webpack builds => tree-shakes => bundles application
    + runs protractor e2e tests
-+ npm run e2e:prod
++ yarn e2e:prod
    + webpack builds => tree-shakes => bundles => compresses application
    + runs protractor e2e tests in production mode
-+ npm run deploy:heroku
++ yarn deploy:heroku (mongodb)
    + webpack builds => tree-shakes => bundles => compresses application
    + prepares git => pushes to heroku remote
