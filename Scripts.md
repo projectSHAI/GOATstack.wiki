@@ -1,5 +1,5 @@
-#Why no task runner like Gulp or Grunt?
-Task runners tend to rely on packages that are specifically designed to make existing packages compatible with the task runner's framework. These gulp/grunt packages can easily become obsolete when the corresponding package is updated. Dealing with the parent packages directly gives us full control in how the application builds without worrying about dependency issues.
+#Why not Gulp or Grunt?
+Task runners like Gulp or Grunt tend to rely on packages that are specifically designed to make existing packages compatible with the task runner's framework. These gulp/grunt packages can easily become obsolete when the corresponding package is updated. Dealing with the parent packages directly gives us full control in how the application builds without worrying about dependency issues.
 
 Scripts will be found in the scripts.js file located in the _config_ folder.
 
