@@ -5,17 +5,56 @@
 <a name="tech"></a>
 ## Main Technologies
 
-[MongoDB](https://www.mongodb.org/), [Express](http://expressjs.com/), [Angular2](https://angular.io/), and [Node.js](http://www.nodejs.org/) are the primary technologies utilized in this purpose built stack. Inspired by [MeanJS](https://github.com/meanjs/mean) and [AngularFullstack](https://github.com/angular-fullstack/generator-angular-fullstack), GOAT has been built to give you an organized and efficient way to start developing secure MEAN web apps with scalability and efficiency in mind.
+The GOATstack is the aggregate of: 
+* zero to many databases
+* a server
+* APIs/Endpoints for server-client & 3rd party communication
+* a front end
+>Within each of the above points comes several packages/libraries/frameworks; each was chosen with one or all of the following in mind: development QOL, security, scale-ability, speed, stability, and consistency.
 
-### MongoDB
+
+The GOATstack has been built to give you an organized and efficient way to start developing secure web apps for a variety of use cases with scale-ability and efficiency in mind. Expanding upon the ideas of [MeanJS](https://github.com/meanjs/mean) and [AngularFullstack](https://github.com/angular-fullstack/generator-angular-fullstack).
+
+## Let's dive in!
+### Databases
+#### [MongoDB](https://www.mongodb.com/)
 MongoDB is an open sourced database which uses a flexible document data model, similar to JSON. Instead of using tables and rows, MongoDB uses key-value pairs to achieve fast, and efficient querying capabilities. This flexibility allows development teams to evolve the data model rapidly as their application requirements change. 
 
-Read the [MongoDB documentaion](https://docs.mongodb.com/) in order to get a better understanding to how this scaleable database can benefit your team!
+Sharding can be troublesome at times, however, if the amount of nodes in your project is relatively stable this is a non issue, and should not detract from the value provided by this Document DB
+
+MongoDB uses WiredTiger as their default storage engine. WiredTiger uses MultiVersion Concurrency Control (MVCC) and will continue to mature over time which will give meaningful gains to the end user.
+
+Read the [MongoDB documentaion](https://docs.mongodb.com/) in order to get a better understanding to how this document database can benefit your team!
 
 <a href="https://www.mongodb.com/mongodb-architecture">
   <img alt="MongoDB Architecture" src="https://www.mongodb.com/assets/images/products/nexus-architecture.png" width="100%">
 </a>
 > The architecture, and core concepts behind MongoDB
+
+### [Apache Cassandra](http://cassandra.apache.org/)
+
+Apache Cassandra is a NoSQL database which scales linearly and boasts 100% up-time. This database is should be considered when scalability and availability are of importance to your project.
+
+With zero fault tolerance this database is a good choice for handling mission critical data.
+Another positive is that Apache Cassandra can scale in real time to meet the traffic demands of your application ramping up to keep up in the busy season or during unexpected spikes in traffic without breaking a sweat. Apache Cassandra can also scale down during slow periods so you don't have to pay for unused resources.
+
+If an enterprise solution is necessary then [DataStax Enterprise](https://www.datastax.com/products/datastax-enterprise) should be taken into consideration.
+
+### SQL databases
+If the websites data-set is medium in size, and scale-ability is not an issue then SQL solutions are a viable choice. 
+
+SQL databases offer valuable functionality such as [joins](https://www.w3schools.com/sql/sql_join.asp) and [ACID](https://msdn.microsoft.com/en-us/library/aa480356.aspx) compliance
+
+The SQL databases we offer through the GOATstack [generator](https://github.com/JCThomas4214/GOAT-yeoman) are as follows
+PostgreSQL
+* MySql
+* MariaDB
+* SQLite
+* MSSQL
+
+### Is your database not on here?
+
+That is fine, integrating your preferred database with the stack is just as easy as any other Node.js project, and if you feel like contributing you can submit a [pull request](https://github.com/projectSHAI/GOATstack/pulls) with your additions!
 
 ### Express.js
 Express.js is a web application framework for NodeJS. This framework comes with a robust set of HTTP utility's and middleware aimed at helping you develop stable, efficient, and predictable API's quickly and easily. This framework takes the focus off of boilerplate code, and let's the developer focus on more important design aspects such as data flows.
