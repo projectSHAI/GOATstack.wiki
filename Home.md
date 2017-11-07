@@ -29,6 +29,7 @@ Read the [MongoDB documentaion](https://docs.mongodb.com/) in order to get a bet
 <a href="https://www.mongodb.com/mongodb-architecture">
   <img alt="MongoDB Architecture" src="https://www.mongodb.com/assets/images/products/nexus-architecture.png" width="100%">
 </a>
+
 > The architecture, and core concepts behind MongoDB
 
 ### Apache Cassandra
@@ -65,6 +66,7 @@ We chose Node.js for two reasons:
 2. Node.js uses [npm](https://www.npmjs.com/), which is the largest package ecosystem in the world. This means there are countless open sourced libraries your team can capitaliize on to accomplish your goals and realize your visions.
 
   <img alt="The EventDriven model" src="http://image.slidesharecdn.com/nodejsslideshare-121104022408-phpapp01/95/nodejs-event-driven-concurrency-for-web-applications-51-638.jpg?cb=1351996088" width="100%">
+
 > Read the [Node.js documentation](https://nodejs.org/en/docs/) in order to get a better understanding on how to utilize this server to make your website lightweight and efficient.
 
 ## APIs
@@ -74,6 +76,7 @@ Express.js is a web application framework for NodeJS. This framework comes with 
 Read the [Express.js documentation](http://expressjs.com/en/api.html)  in order to get a better understanding on how to responsibly manage and direct data from one point to another in a secure and efficient manner.
 
 <img alt="Express Middleware Pattern" src="http://image.slidesharecdn.com/introtonode-140914093424-phpapp01/95/intro-to-nodejs-14-638.jpg?cb=1410687757" width="100%">
+
 > Above is a visual representation of the HTTP data-flow which gets filtered, altered, and/or sanitized before it reaches the main task created by you.
 
 ## Front End
@@ -85,6 +88,7 @@ Read the [Angular documentation](https://angular.io/docs/ts/latest/) in order to
 <a href="https://angular.io/docs/ts/latest/guide/architecture.html">
   <img alt="Angular2 Architecture" src="https://angular.io/generated/images/guide/architecture/overview2.png" width="100%">
 </a>
+
 > Angular focuses on a modular design pattern which utilizes modules and components to organize the client code. This increases predictability and ease of testing at the expense of flexibility. This is accomplished by their eight main building blocks which are defined in the above info-graphic; click on the image to learn more.
 
 <a name="libs"></a>
