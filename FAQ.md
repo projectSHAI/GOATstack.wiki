@@ -1,56 +1,11 @@
-#Frequently asked questions
+# Frequently asked questions
 
-###Question:
+### Question:
 
-###Answer:
+### Answer:
 ___
 
-###Question:
+### Question:
 
-###Answer:
-___
-
-###Question:
-
-###Answer:
-___
-
-###Question:
-
-###Answer:
-___
-
-###Question:
-
-###Answer:
-___
-
-###Question:
-
-###Answer:
-___
-
-###Question:
-
-###Answer:
-___
-
-###Question:
-
-###Answer:
-___
-
-###Question:
-
-###Answer:
-___
-
-###Question:
-
-###Answer:
-___
-
-###Question:
-
-###Answer:
+### Answer:
 ___
