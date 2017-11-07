@@ -1,6 +1,6 @@
-##Welcome to the Server side!
+## Welcome to the Server side!
 
-###Technologies you will use:
+### Technologies you will use:
 * [Express]()       - A web framework for Node.js
 * [Node.Js]()       - A JavaScript runtime built on Chrome's V8 JavaScript engine
 * [npm]()           - The Node package manager 
@@ -8,7 +8,7 @@
 * [Mongo database() - A non relational database
 * [SocketIO]()      - An event driven bi-directional data transfer engine 
 
-##Key Concepts which are embraced:
+## Key Concepts which are embraced:
 
 * API:
 * Model:
@@ -16,12 +16,12 @@
 * Routes:
 * Ports:
 
-#Files you will be making:
+# Files you will be making:
 
-##api
+## api
 
 Location: `root/server/api/`
 
-##routes
+## routes
 
 Location: `root/server/`
