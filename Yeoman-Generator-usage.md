@@ -1,15 +1,15 @@
-#What is Yeoman?
+# What is Yeoman?
 The [Yeoman Generator]() is a command line interface which we utilize to create boilerplate for extending the stack with user defined file names and parameters. 
 
-#Getting started
+# Getting started
 
-##Installing Stack Yeoman
+## Installing Stack Yeoman
 
 ```sh
 $ npm install -g yo generator-goatstack
 ```
 
-#Using Yeoman to build the stack
+# Using Yeoman to build the stack
 
 ```sh
 $ mkdir [appName] && cd [appName]
@@ -18,7 +18,7 @@ $ yo goatstack [name?]
 
 _**NOTE**: generator will prompt for the appName, description, keywords to initialize the stack template_
 
-##Available Yeoman commands
+## Available Yeoman commands
 
 * Module
   * `yo goatstack:module [name?]`
