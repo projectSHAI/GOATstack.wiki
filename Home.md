@@ -8,7 +8,7 @@
 The GOATstack is the aggregate of: 
 * zero to many databases
 * a server
-* APIs/Endpoints for server-client & 3rd party communication
+* APIs for server-client & 3rd party communication
 * a front end
 >Within each of the above points comes several packages/libraries/frameworks; each was chosen with one or all of the following in mind: development QOL, security, scale-ability, speed, stability, and consistency.
 
@@ -16,9 +16,9 @@ The GOATstack is the aggregate of:
 The GOATstack has been built to give you an organized and efficient way to start developing secure web apps for a variety of use cases with scale-ability and efficiency in mind. Expanding upon the ideas of [MeanJS](https://github.com/meanjs/mean) and [AngularFullstack](https://github.com/angular-fullstack/generator-angular-fullstack).
 
 ## Let's dive in!
-### Databases
-#### [MongoDB](https://www.mongodb.com/)
-MongoDB is an open sourced database which uses a flexible document data model, similar to JSON. Instead of using tables and rows, MongoDB uses key-value pairs to achieve fast, and efficient querying capabilities. This flexibility allows development teams to evolve the data model rapidly as their application requirements change. 
+## Databases
+#### MongoDB
+[MongoDB](https://www.mongodb.com/) is an open sourced database which uses a flexible document data model, similar to JSON. Instead of using tables and rows, MongoDB uses key-value pairs to achieve fast, and efficient querying capabilities. This flexibility allows development teams to evolve the data model rapidly as their application requirements change. 
 
 Sharding can be troublesome at times, however, if the amount of nodes in your project is relatively stable this is a non issue, and should not detract from the value provided by this Document DB
 
@@ -31,9 +31,8 @@ Read the [MongoDB documentaion](https://docs.mongodb.com/) in order to get a bet
 </a>
 > The architecture, and core concepts behind MongoDB
 
-### [Apache Cassandra](http://cassandra.apache.org/)
-
-Apache Cassandra is a NoSQL database which scales linearly and boasts 100% up-time. This database is should be considered when scalability and availability are of importance to your project.
+### Apache Cassandra
+[Apache Cassandra](http://cassandra.apache.org/) is a NoSQL database which scales linearly and boasts 100% up-time. This database is should be considered when scalability and availability are of importance to your project.
 
 With zero fault tolerance this database is a good choice for handling mission critical data.
 Another positive is that Apache Cassandra can scale in real time to meet the traffic demands of your application ramping up to keep up in the busy season or during unexpected spikes in traffic without breaking a sweat. Apache Cassandra can also scale down during slow periods so you don't have to pay for unused resources.
@@ -56,24 +55,7 @@ PostgreSQL
 
 That is fine, integrating your preferred database with the stack is just as easy as any other Node.js project, and if you feel like contributing you can submit a [pull request](https://github.com/projectSHAI/GOATstack/pulls) with your additions!
 
-### Express.js
-Express.js is a web application framework for NodeJS. This framework comes with a robust set of HTTP utility's and middleware aimed at helping you develop stable, efficient, and predictable API's quickly and easily. This framework takes the focus off of boilerplate code, and let's the developer focus on more important design aspects such as data flows.
-
-Read the [Express.js documentation](http://expressjs.com/en/api.html)  in order to get a better understanding on how to responsibly manage and direct data from one point to another in a secure and efficient manner.
-
-<img alt="Express Middleware Pattern" src="http://image.slidesharecdn.com/introtonode-140914093424-phpapp01/95/intro-to-nodejs-14-638.jpg?cb=1410687757" width="100%">
-> Above is a visual representation of the HTTP dataflow which gets filtered, altered, and/or sanitized before it reaches the main task created by you.
-
-### Angular2
-Angular2 is a frontend framework which aims to close the gap between native application and website.
-
-Read the [Angular2 documentation](https://angular.io/docs/ts/latest/) in order to get a better understanding on how to create a seamless user experience which feels more like a native app.
-
-<a href="https://angular.io/docs/ts/latest/guide/architecture.html">
-  <img alt="Angular2 Architecture" src="https://angular.io/resources/images/devguide/architecture/overview2.png" width="100%">
-</a>
-> Angular2 emphasizes on modularity, which increases stability and ease of testing. This is accomplished by their eight main building blocks which are defined in the above infographic; click on the image to learn more.
-
+## Server
 ### NodeJS
 Node.js is a javascript server that is runtime built and runs on [Chrome's V8 Javascript engine](https://developers.google.com/v8/)
 
@@ -84,6 +66,26 @@ We chose Node.js for two reasons:
 
   <img alt="The EventDriven model" src="http://image.slidesharecdn.com/nodejsslideshare-121104022408-phpapp01/95/nodejs-event-driven-concurrency-for-web-applications-51-638.jpg?cb=1351996088" width="100%">
 > Read the [Node.js documentation](https://nodejs.org/en/docs/) in order to get a better understanding on how to utilize this server to make your website lightweight and efficient.
+
+## APIs
+### Express.js
+Express.js is a web application framework for NodeJS. This framework comes with a robust set of HTTP utility's and middleware aimed at helping you develop stable, efficient, and predictable API's quickly and easily. This framework takes the focus off of boilerplate code, and let's the developer focus on more important design aspects such as data flows.
+
+Read the [Express.js documentation](http://expressjs.com/en/api.html)  in order to get a better understanding on how to responsibly manage and direct data from one point to another in a secure and efficient manner.
+
+<img alt="Express Middleware Pattern" src="http://image.slidesharecdn.com/introtonode-140914093424-phpapp01/95/intro-to-nodejs-14-638.jpg?cb=1410687757" width="100%">
+> Above is a visual representation of the HTTP data-flow which gets filtered, altered, and/or sanitized before it reaches the main task created by you.
+
+## Front End
+### Angular
+Angular is a front end framework which aims to close the gap between native application and website.
+
+Read the [Angular documentation](https://angular.io/docs/ts/latest/) in order to get a better understanding on how to create a seamless user experience which feels more like a native app.
+
+<a href="https://angular.io/docs/ts/latest/guide/architecture.html">
+  <img alt="Angular2 Architecture" src="https://angular.io/generated/images/guide/architecture/overview2.png" width="100%">
+</a>
+> Angular focuses on a modular design pattern which utilizes modules and components to organize the client code. This increases predictability and ease of testing at the expense of flexibility. This is accomplished by their eight main building blocks which are defined in the above info-graphic; click on the image to learn more.
 
 <a name="libs"></a>
 ## Integrated Libraries and Modules
