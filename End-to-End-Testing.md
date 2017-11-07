@@ -12,7 +12,7 @@
 
 ## For e2e testing all layers are taken into consideration. Components are indirectly responsible for what is reflected in the DOM through the html template, but they are served with data from the server. The idea is to test all possible click events and reactions on the web application.
 
-#Examples
+# Examples
 
 ## app.e2e-spec.ts
 
